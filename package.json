@@ -1,0 +1,16 @@
+{
+  "name": "iec-atividade07",
+  "version": "1.0.0",
+  "description": "Atividade 7 - Introdução a Testes Automatizados Avançados (IEC - FATEC)",
+  "main": "src/processamento.js",
+  "scripts": {
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": ["testes", "jest", "iec", "fatec"],
+  "author": "Gustavo Silva",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
